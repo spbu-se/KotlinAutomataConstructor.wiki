@@ -1,3 +1,16 @@
+## Ссылки для скачивания
+  * [Скачать для Windows-64 bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.1.0/AutomataConstructor-1.1.0-win-64-bit.msi)
+    * Установщик автоматически установит все зависимости
+    * Если не доверяете установщику, требующему прав администратора, используйте версию для Windows-32 bit
+  * [Скачать для Windows-32 bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.1.0/automaton-constructor-1.1.0-win-32-bit.jar)
+    * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://www.oracle.com/java/technologies/downloads/#java17) (выберите MSI установщик в во вкладке Windows)
+  * [Скачать для Linux](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.1.0/AutomataConstructor-1.1.0-linux.zip)
+    * Дополнительно требуется хотя бы Java 11, можно установить командой `sudo apt-get install openjdk-17-jre`
+  * [Скачать для macOS](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.1.0/AutomataConstructor-1.1.0-macos.jar)
+    * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://www.oracle.com/java/technologies/downloads/#java17) (выберите DMG установщик в во вкладке macOS)
+
+## Содержание
+
   * [Быстрый старт](https://github.com/spbu-se/KotlinAutomataConstructor/wiki/%D0%91%D1%8B%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D1%81%D1%82%D0%B0%D1%80%D1%82)
     * [Установка](https://github.com/spbu-se/KotlinAutomataConstructor/wiki/%D0%91%D1%8B%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D1%81%D1%82%D0%B0%D1%80%D1%82#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0)
     * [Создание вычислителя](https://github.com/spbu-se/KotlinAutomataConstructor/wiki/%D0%91%D1%8B%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D1%81%D1%82%D0%B0%D1%80%D1%82#%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B2%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8F)
