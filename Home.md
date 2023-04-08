@@ -1,7 +1,6 @@
 ## Ссылки для скачивания
   * [Скачать для Windows-64 bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-2/automaton.constructor-1.2.0-SNAPSHOT-win-64-bit.rar)
-    * Установщик автоматически установит все зависимости
-    * Если не доверяете установщику, требующему прав администратора, используйте версию для Windows-32 bit
+    * Установщик автоматически установит все зависимости (альтернативно можно запустить предустановленную версию из jar-архива)
   * [Скачать для Windows-32 bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-2/automaton-constructor-1.2.0-SNAPSHOT-win-32-bit.jar)
     * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://www.oracle.com/java/technologies/downloads/#java17) (выберите MSI установщик во вкладке Windows)
   * [Скачать для Linux](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-2/automaton-constructor-1.2.0-SNAPSHOT-linux.zip)
