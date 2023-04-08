@@ -3,11 +3,11 @@
     * Установщик автоматически установит все зависимости
     * Если не доверяете установщику, требующему прав администратора, используйте версию для Windows-32 bit
   * [Скачать для Windows-32 bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.1.0/automaton-constructor-1.1.0-win-32-bit.jar)
-    * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://www.oracle.com/java/technologies/downloads/#java17) (выберите MSI установщик в во вкладке Windows)
+    * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://www.oracle.com/java/technologies/downloads/#java17) (выберите MSI установщик во вкладке Windows)
   * [Скачать для Linux](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.1.0/AutomataConstructor-1.1.0-linux.zip)
     * Дополнительно требуется хотя бы Java 11, можно установить командой `sudo apt-get install openjdk-17-jre`
   * [Скачать для macOS](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.1.0/AutomataConstructor-1.1.0-macos.jar)
-    * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://www.oracle.com/java/technologies/downloads/#java17) (выберите DMG установщик в во вкладке macOS)
+    * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://www.oracle.com/java/technologies/downloads/#java17) (выберите DMG установщик во вкладке macOS)
 
 ## Содержание
 
