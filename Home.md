@@ -1,12 +1,33 @@
 ## Ссылки для скачивания
-  * [Скачать для Windows-64 bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-4/automaton-constructor-1.2.0-SNAPSHOT-win-64-bit.rar)
-    * Установщик автоматически установит все зависимости (альтернативно можно запустить предустановленную версию из jar-архива)
-  * [Скачать для Windows-32 bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-4/automaton-constructor-1.2.0-SNAPSHOT-win-32-bit.jar)
-    * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://www.oracle.com/java/technologies/downloads/#java17) (выберите MSI установщик во вкладке Windows)
-  * [Скачать для Linux](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-4/automaton-constructor-1.2.0-SNAPSHOT-linux.zip)
+<details>
+<summary>Windows</summary> 
+
+  * [Скачать для 64-bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-5/automaton-constructor-1.2.0-SNAPSHOT-win-64-bit.rar)
+    * Установщик автоматически установит зависимости (альтернативно можно запустить предустановленную версию из jar-архива)
+  * [Скачать для 32-bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-5/automaton-constructor-1.2.0-SNAPSHOT-win-32-bit.jar)
+    * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://www.azul.com/downloads/?version=java-17-lts&os=windows&architecture=x86-32-bit&package=jdk#zulu) (выберите `.msi` установщик)
+
+</details>
+
+<details>
+<summary>Linux</summary> 
+
+  * [Скачать для x64](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-5/automaton-constructor-1.2.0-SNAPSHOT-linux-x64.zip)
     * Дополнительно требуется хотя бы Java 11, можно установить командой `sudo apt-get install openjdk-17-jre`
-  * [Скачать для macOS](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-4/automaton-constructor-1.2.0-SNAPSHOT-macos.jar)
-    * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://www.oracle.com/java/technologies/downloads/#java17) (выберите DMG установщик во вкладке macOS)
+  * [Скачать для ARM64](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-5/automaton-constructor-1.2.0-SNAPSHOT-linux-arm64.zip)
+    * Дополнительно требуется хотя бы Java 11, можно установить командой `sudo apt-get install openjdk-17-jre`
+
+</details>
+
+<details>
+<summary>macOS</summary> 
+
+  * [Скачать для x64](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-5/automaton-constructor-1.2.0-SNAPSHOT-macos-x64.jar)
+    * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://download.oracle.com/java/17/latest/jdk-17_macos-x64_bin.dmg)
+  * [Скачать для ARM64](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.0-SNAPSHOT-5/automaton-constructor-1.2.0-SNAPSHOT-macos-arm64.jar)
+    * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://download.oracle.com/java/17/latest/jdk-17_macos-aarch64_bin.dmg)
+
+</details>
 
 ## Содержание
 
