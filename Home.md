@@ -2,9 +2,9 @@
 <details>
 <summary>Windows</summary> 
 
-  * [Скачать для 64-bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.1/automaton-constructor-1.2.1-win-64-bit.rar)
+  * [Скачать для 64-bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.3.0-SNAPSHOT/automaton-constructor-1.3.0-SNAPSHOT-win-64-bit.zip)
     * Установщик автоматически установит зависимости (альтернативно можно запустить предустановленную версию из jar-архива)
-  * [Скачать для 32-bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.1/automaton-constructor-1.2.1-win-32-bit.jar)
+  * [Скачать для 32-bit](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.3.0-SNAPSHOT/automaton-constructor-1.3.0-SNAPSHOT-win-32-bit.jar)
     * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://www.azul.com/downloads/?version=java-17-lts&os=windows&architecture=x86-32-bit&package=jdk#zulu) (выберите `.msi` установщик)
 
 </details>
@@ -12,9 +12,9 @@
 <details>
 <summary>Linux</summary> 
 
-  * [Скачать для x64](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.1/automaton-constructor-1.2.1-linux-x64.zip)
+  * [Скачать для x64](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.3.0-SNAPSHOT/automaton-constructor-1.3.0-SNAPSHOT-linux-x64.zip)
     * Дополнительно требуется хотя бы Java 11, можно установить командой `sudo apt-get install openjdk-17-jre`
-  * [Скачать для ARM64](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.1/automaton-constructor-1.2.1-linux-arm64.zip)
+  * [Скачать для ARM64](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.3.0-SNAPSHOT/automaton-constructor-1.3.0-SNAPSHOT-linux-arm64.zip)
     * Дополнительно требуется хотя бы Java 11, можно установить командой `sudo apt-get install openjdk-17-jre`
 
 </details>
@@ -22,9 +22,9 @@
 <details>
 <summary>macOS</summary> 
 
-  * [Скачать для x64](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.1/automaton-constructor-1.2.1-macos-x64.jar)
+  * [Скачать для x64](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.3.0-SNAPSHOT/automaton-constructor-1.3.0-SNAPSHOT-macos-x64.jar)
     * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://download.oracle.com/java/17/latest/jdk-17_macos-x64_bin.dmg)
-  * [Скачать для ARM64](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.2.1/automaton-constructor-1.2.1-macos-arm64.jar)
+  * [Скачать для ARM64](https://github.com/spbu-se/KotlinAutomataConstructor/releases/download/v1.3.0-SNAPSHOT/automaton-constructor-1.3.0-SNAPSHOT-macos-arm64.jar)
     * Дополнительно требуется хотя бы Java 11, можно скачать установщик [здесь](https://download.oracle.com/java/17/latest/jdk-17_macos-aarch64_bin.dmg)
 
 </details>
